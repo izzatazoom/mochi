@@ -1,0 +1,62 @@
+# This repository is public. Personal data must never be committed.
+# This is a safety net only: still review every file before pushing.
+
+# Personal forms, notes and plans
+[Mm]oney/
+[Ff]itness/
+my-*.md
+*.private.*
+private/
+
+# Chats, databases, uploads and runtime data
+data/
+uploads/
+cache/
+*.db
+*.db-*
+*.sqlite*
+*.jsonl
+
+# Backups, logs and exports
+[Bb]ackup*/
+*.bak
+*.log
+logs/
+*.tar
+*.tar.*
+*.tgz
+*.zip
+
+# Voice recordings
+recordings/
+*.wav
+*.mp3
+*.ogg
+*.webm
+*.m4a
+
+# Secrets and machine-specific settings
+.env
+.env.*
+!.env.example
+*.env
+*.key
+*.pem
+*.crt
+*.token
+*secret_key*
+credentials*
+.claude/
+
+# Models, environments and downloads
+models/
+*.gguf
+*.onnx
+*.safetensors
+envs/
+.venv/
+venv/
+.staging/
+__pycache__/
+*.pyc
+*.whl
